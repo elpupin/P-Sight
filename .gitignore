@@ -1,1 +1,13 @@
-resource.res
+*.exe
+*.dll
+*.res
+*.o
+*.obj
+*.out
+
+# Configuracion local de VS Code
+.vscode/
+
+# Archivos ocultos de Windows
+Thumbs.db
+desktop.ini
